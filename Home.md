@@ -82,16 +82,23 @@
 1. 커밋 메시지
     
     ```bash
-    
     feat: implement getThemeList()
+    새로운 기능의 추가
     
     fix: getThemeList() key error
+    이슈에 따른 버그 수정.
     
     docs: 
+    주석 편집이나 readme 편집 등.
     
     build: 
+    배포 및 빌드 설정 관련. 번들 최적화 등
     
     test: 
+    테스트 코드 및 테스트 케이스의 작성, 테스트 설정 등
+
+    refactor: 
+    기존 코드의 수정이나 잡다한 수정사항. 다른 모듈에 영향을 미치지 않는 수정사항.
     ```
     
 2. 주석
